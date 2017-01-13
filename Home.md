@@ -1,1 +1,1 @@
-Welcome to the leaving-cert-papers wiki!
+[Accounting](https://github.com/seanmacentee/leaving-cert-papers/wiki/Accounting)
